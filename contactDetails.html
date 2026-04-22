@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="name"></h2>
+<p id="number"></p>
+
+<!-- Call & Message -->
+<a id="callBtn">📞 Call</a><br><br>
+<a id="msgBtn">💬 Message</a><br><br>
+
+<!-- Social links -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<div class="card">
+  <h1 id="name"></h1>
+  <p id="number"></p>
+
+  <div class="actions">
+    <a id="callBtn">📞 Call</a>
+    <a id="msgBtn">💬 Message</a>
+  </div>
+
+  <div class="social">
+  <a href="https://facebook.com" target="_blank">🌐 Facebook</a>
+  <a href="https://instagram.com" target="_blank">📷 Instagram</a>
+  <a href="https://linkedin.com" target="_blank">💼 LinkedIn</a>
+  <a href="https://twitter.com" target="_blank">🐦 Twitter</a>
+  <a href="https://github.com" target="_blank">💻 GitHub</a>
+  <a href="https://wa.me/9876543210" target="_blank">📲 WhatsApp</a>
+  </div>
+</div>
+
+<script>
+const name = localStorage.getItem("contactName");
+const number = localStorage.getItem("contactNumber");
+
+document.getElementById("name").innerText = name;
+document.getElementById("number").innerText = "📱 " + number;
+
+document.getElementById("callBtn").href = "tel:" + number;
+document.getElementById("msgBtn").href = "sms:" + number;
+document.getElementById("whatsappBtn").href = "https://wa.me/" + number;
+</script>
+</body>
+</html>
